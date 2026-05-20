@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkiAlpine | Catálogo</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="../css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="../index/index.html">
+        <span class="logo-icono">⛷</span>
+        <div class="logo-texto">
+          <span class="logo-nombre">SkiAlpine</span>
+          <span class="logo-slogan">La cumbre del equipamiento</span>
+        </div>
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav mx-auto gap-1">
+          <li class="nav-item"><a class="nav-link" href="../index/index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link active" href="catalogo.html">Catálogo</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        </ul>
+        <button class="btn-carrito nav-link position-relative" data-bs-toggle="offcanvas" data-bs-target="#panelCarrito">
+          <i class="bi bi-bag"></i> Carrito
+          <span class="carrito-badge" id="carrito-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- CABECERA -->
+  <section class="page-header">
+    <div class="container">
+      <nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../index/index.html">Inicio</a></li><li class="breadcrumb-item active">Catálogo</li></ol></nav>
+      <span class="subtitulo-seccion">Toda nuestra selección</span>
+      <h1 class="titulo-seccion">CATÁLOGO <span>COMPLETO</span></h1>
+      <div class="linea-decorativa"></div>
+      <p class="texto-muted">Selección curada de los mejores esquís para cada tipo de esquiador.</p>
+    </div>
+  </section>
+
+  <!-- CATÁLOGO CON FILTROS -->
+  <section class="seccion">
+    <div class="container">
+      <div class="row g-5">
+        <!-- FILTROS -->
+        <div class="col-lg-3">
+          <div class="filtros-box">
+            <h5><i class="bi bi-funnel me-2"></i> Filtros</h5>
+            <div class="filtro-grupo">
+              <label class="filtro-label">Categoría</label>
+              <div class="filtro-opciones">
+                <button id="filtro-todos" class="btn-filtro active" onclick="filtrarProductos('todos')"><i class="bi bi-grid-3x3-gap"></i> Todos</button>
+                <button id="filtro-pista" class="btn-filtro" onclick="filtrarProductos('pista')"><i class="bi bi-lightning"></i> Pista</button>
+                <button id="filtro-freeride" class="btn-filtro" onclick="filtrarProductos('freeride')"><i class="bi bi-snow"></i> Freeride</button>
+                <button id="filtro-travesia" class="btn-filtro" onclick="filtrarProductos('travesia')"><i class="bi bi-compass"></i> Travesía</button>
+              </div>
+            </div>
+            <div class="rango-precio">
+              <label class="filtro-label">Precio máximo: <span id="valor-precio">1200</span>€</label>
+              <input type="range" class="form-range" min="200" max="1200" step="50" value="1200" id="rango-precio" oninput="actualizarPrecio(this.value)" style="accent-color:var(--azul-principal);">
+              <div style="display:flex;justify-content:space-between;font-size:.7rem;color:var(--gris-medio);"><span>200€</span><span>1.200€</span></div>
+            </div>
+            <button class="btn-secundario w-100 justify-content-center" onclick="limpiarFiltros()"><i class="bi bi-x-circle"></i> Limpiar filtros</button>
+          </div>
+        </div>
+        <!-- GRID PRODUCTOS -->
+        <div class="col-lg-9">
+          <div class="producto-header">
+            <p class="producto-contador">Mostrando <strong id="contador-resultados">8</strong> productos</p>
+            <select id="ordenar-por" onchange="aplicarFiltros()" class="ordenar-select"><option value="defecto">Por defecto</option><option value="precio-asc">Precio: menor a mayor</option><option value="precio-desc">Precio: mayor a menor</option><option value="puntuacion">Mejor valorados</option></select>
+          </div>
+          <div class="row g-4" id="grid-productos"></div>
+          <div id="sin-resultados" class="sin-resultados"><i class="bi bi-search"></i><h3>Sin resultados</h3><p>Prueba a cambiar el precio máximo o la categoría</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="navbar-brand mb-3"><span class="logo-icono">⛷</span><div class="logo-texto"><span class="logo-nombre">SkiAlpine</span><span class="logo-slogan" style="color:#a0a8b8;">La cumbre del equipamiento</span></div></div>
+          <p class="footer-desc">Tu tienda de referencia en esquís desde 2010.</p>
+        </div>
+        <div class="col-6 col-lg-2"><h5>Tienda</h5><ul><li><a href="catalogo.html">Catálogo</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+        <div class="col-lg-4"><h5>Contacto</h5><p style="font-size:.82rem;color:#a0a8b8;"><i class="bi bi-envelope me-2" style="color:var(--azul-principal);"></i>hola@skialpine.es<br><i class="bi bi-telephone me-2" style="color:var(--azul-principal);"></i>+34 958 000 000</p></div>
+      </div>
+      <div class="footer-bottom"><p>© 2025 SkiAlpine. Todos los derechos reservados.</p></div>
+    </div>
+  </footer>
+
+  <!-- CARRITO LATERAL -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="panelCarrito">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title"><i class="bi bi-bag me-2"></i> Tu Carrito</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body" id="lista-carrito"></div>
+    <div class="p-3 border-top">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <span style="font-size:.82rem;text-transform:uppercase;letter-spacing:.1em;color:var(--gris-medio);">Total</span>
+        <span class="total-carrito" id="total-carrito">0€</span>
+      </div>
+      <button class="btn-principal w-100 justify-content-center"><i class="bi bi-credit-card"></i> Finalizar Compra</button>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast-confirmacion" class="toast-notification"><i class="bi bi-check-circle-fill"></i><span id="toast-mensaje">Producto añadido</span></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../JavaScript/main.js"></script>
+  <script>let categoriaActiva='todos',precioMaximo=1200;function actualizarPrecio(e){precioMaximo=parseInt(e);document.getElementById('valor-precio').textContent=e;aplicarFiltros()}function filtrarProductos(e){categoriaActiva=e;document.querySelectorAll('.btn-filtro').forEach(t=>t.classList.remove('active'));document.getElementById('filtro-'+e)?.classList.add('active');aplicarFiltros()}function aplicarFiltros(){let e=productos;categoriaActiva!=='todos'&&(e=e.filter(t=>t.categoria===categoriaActiva));e=e.filter(t=>t.precio<=precioMaximo);const t=document.getElementById('ordenar-por').value;'precio-asc'===t&&(e=[...e].sort((t,o)=>t.precio-o.precio)),'precio-desc'===t&&(e=[...e].sort((t,o)=>o.precio-t.precio)),'puntuacion'===t&&(e=[...e].sort((t,o)=>o.puntuacion-t.puntuacion));const o=document.getElementById('grid-productos'),s=document.getElementById('sin-resultados'),i=document.getElementById('contador-resultados');0===e.length?(o.innerHTML='',s.style.display='block'):(s.style.display='none',o.innerHTML=e.map(e=>crearTarjeta(e)).join(''));i&&(i.textContent=e.length)}function limpiarFiltros(){categoriaActiva='todos',precioMaximo=1200,document.getElementById('rango-precio').value=1200,document.getElementById('valor-precio').textContent='1200',document.getElementById('ordenar-por').value='defecto',filtrarProductos('todos')}</script>
+</body>
+</html>
