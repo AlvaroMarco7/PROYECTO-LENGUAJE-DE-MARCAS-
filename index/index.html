@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkiAlpine | Inicio</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="../css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <span class="logo-icono">⛷</span>
+        <div class="logo-texto">
+          <span class="logo-nombre">SkiAlpine</span>
+          <span class="logo-slogan">La cumbre del equipamiento</span>
+        </div>
+      </a>
+
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav mx-auto gap-1">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="../paginas/catalogo.html">Catálogo</a></li>
+          <li class="nav-item"><a class="nav-link" href="../paginas/contacto.html">Contacto</a></li>
+        </ul>
+        <button class="btn-carrito nav-link position-relative"
+                data-bs-toggle="offcanvas" data-bs-target="#panelCarrito">
+          <i class="bi bi-bag"></i> Carrito
+          <span class="carrito-badge" id="carrito-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+
+ 
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 text-white">
+          <span class="hero-subtitle">⛰ Temporada 2024 · 2025</span>
+          <h1 class="hero-title">DOMINA<br><span>LA NIEVE</span><br>SIN LÍMITES</h1>
+          <p class="hero-text">Los mejores esquís del mundo para cada tipo de terreno. Desde la pista perfecta hasta la nieve virgen más extrema.</p>
+          <div class="d-flex gap-3 flex-wrap">
+            <a href="../paginas/catalogo.html" class="btn-principal"><i class="bi bi-grid-3x3-gap"></i> Ver Catálogo</a>
+            <a href="../paginas/contacto.html" class="btn-asesor"><i class="bi bi-headset"></i> Asesoramiento</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <div class="stat-value">+500</div>
+              <div class="stat-label">Modelos</div>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <div class="stat-value">30+</div>
+              <div class="stat-label">Marcas</div>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <div class="stat-value">15</div>
+              <div class="stat-label">Años</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 d-none d-lg-block hero-img">
+          <img src="https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=600&q=80" alt="Esquiador en montaña" class="hero-img-main">
+          <div class="hero-rating">
+            <i class="bi bi-star-fill star-icon"></i>
+            <div>
+              <div class="rating-value">4.9 / 5</div>
+              <div class="rating-text">+2.000 reseñas verificadas</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="seccion-azul py-4">
+    <div class="container">
+      <div class="row g-0 text-center">
+        <div class="col-6 col-md-3 benefit-item">
+          <i class="bi bi-truck benefit-icon"></i>
+          <div class="benefit-title">Envío Gratis</div>
+          <div class="benefit-text">Pedidos +300€</div>
+        </div>
+        <div class="col-6 col-md-3 benefit-item">
+          <i class="bi bi-shield-check benefit-icon"></i>
+          <div class="benefit-title">Garantía 2 Años</div>
+          <div class="benefit-text">En todos los productos</div>
+        </div>
+        <div class="col-6 col-md-3 benefit-item">
+          <i class="bi bi-arrow-counterclockwise benefit-icon"></i>
+          <div class="benefit-title">30 días</div>
+          <div class="benefit-text">Devolución fácil</div>
+        </div>
+        <div class="col-6 col-md-3 benefit-item">
+          <i class="bi bi-headset benefit-icon"></i>
+          <div class="benefit-title">Expertos Reales</div>
+          <div class="benefit-text">Asesoramiento personal</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="seccion">
+    <div class="container">
+      <div class="row mb-5">
+        <div class="col-lg-6">
+          <span class="subtitulo-seccion">Lo más vendido</span>
+          <h2 class="titulo-seccion">PRODUCTOS <span>DESTACADOS</span></h2>
+          <div class="linea-decorativa"></div>
+          <p class="texto-muted">Una selección de nuestros esquís más valorados por la comunidad.</p>
+        </div>
+        <div class="col-lg-6 d-flex align-items-end justify-content-lg-end">
+          <a href="../paginas/catalogo.html" class="btn-secundario">
+            Ver todo el catálogo <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+      <div class="row g-4" id="grid-productos"></div>
+    </div>
+  </section>
+
+
+  <section class="seccion-gris seccion">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <img src="https://images.unsplash.com/photo-1605540436563-5bca919ae766?w=600&q=80" alt="Freeride" class="freeride-img">
+        </div>
+        <div class="col-lg-6">
+          <span class="subtitulo-seccion">Freeride Collection</span>
+          <h2 class="titulo-seccion">NIEVE VIRGEN, <span>SIN LÍMITES</span></h2>
+          <div class="linea-decorativa"></div>
+          <p class="texto-muted mb-4">Los esquís de freeride más avanzados del mercado. Flotabilidad, control y diversión en cada descenso.</p>
+          <ul class="list-unstyled mb-4">
+            <li class="check-item"><i class="bi bi-check-circle-fill check-icon"></i> Anchos entre 90mm y 120mm de talla</li>
+            <li class="check-item"><i class="bi bi-check-circle-fill check-icon"></i> Construcciones ligeras y resistentes</li>
+            <li class="check-item"><i class="bi bi-check-circle-fill check-icon"></i> Marcas como Salomon, K2, Head, Völkl</li>
+          </ul>
+          <a href="../paginas/catalogo.html" class="btn-principal"><i class="bi bi-snow"></i> Ver Freeride</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="seccion">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="subtitulo-seccion">Trabajamos con los mejores</span>
+        <h2 class="titulo-seccion">NUESTRAS <span>MARCAS</span></h2>
+        <div class="linea-decorativa centrada"></div>
+      </div>
+      <div class="row g-3 justify-content-center">
+        <div class="col-6 col-md-3 col-lg-2"><div class="marca-box"><div class="marca-nombre">ROSSIGNOL</div><div class="marca-info">Francia · 1907</div></div></div>
+        <div class="col-6 col-md-3 col-lg-2"><div class="marca-box"><div class="marca-nombre">SALOMON</div><div class="marca-info">Francia · 1947</div></div></div>
+        <div class="col-6 col-md-3 col-lg-2"><div class="marca-box"><div class="marca-nombre">ATOMIC</div><div class="marca-info">Austria · 1955</div></div></div>
+        <div class="col-6 col-md-3 col-lg-2"><div class="marca-box"><div class="marca-nombre">HEAD</div><div class="marca-info">Austria · 1950</div></div></div>
+        <div class="col-6 col-md-3 col-lg-2"><div class="marca-box"><div class="marca-nombre">K2</div><div class="marca-info">USA · 1961</div></div></div>
+        <div class="col-6 col-md-3 col-lg-2"><div class="marca-box"><div class="marca-nombre">DYNAFIT</div><div class="marca-info">Alemania · 1950</div></div></div>
+      </div>
+    </div>
+  </section>
+
+
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="navbar-brand mb-3">
+            <span class="logo-icono">⛷</span>
+            <div class="logo-texto">
+              <span class="logo-nombre">SkiAlpine</span>
+              <span class="logo-slogan" style="color:#a0a8b8;">La cumbre del equipamiento</span>
+            </div>
+          </div>
+          <p class="footer-desc">Tu tienda de referencia en esquís desde 2010. Expertos apasionados al servicio de tu aventura.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-btn"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="social-btn"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h5>Tienda</h5>
+          <ul>
+            <li><a href="../paginas/catalogo.html">Catálogo</a></li>
+            <li><a href="../paginas/catalogo.html">Pista</a></li>
+            <li><a href="../paginas/catalogo.html">Freeride</a></li>
+            <li><a href="../paginas/catalogo.html">Travesía</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h5>Empresa</h5>
+          <ul>
+            <li><a href="#">Sobre nosotros</a></li>
+            <li><a href="../paginas/contacto.html">Contacto</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h5>Contacto</h5>
+          <ul class="footer-contact">
+            <li><i class="bi bi-geo-alt"></i><span>Avda. Sierra Nevada, 42 · Granada</span></li>
+            <li><i class="bi bi-telephone"></i><a href="tel:+34958000000">+34 958 000 000</a></li>
+            <li><i class="bi bi-envelope"></i><a href="mailto:hola@skialpine.es">hola@skialpine.es</a></li>
+            <li><i class="bi bi-clock"></i><span>Lun–Sab: 10:00–19:00</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 SkiAlpine. Todos los derechos reservados.</p>
+        <div class="footer-links">
+          <a href="#">Privacidad</a>
+          <a href="#">Términos</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="panelCarrito">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title"><i class="bi bi-bag me-2"></i> Tu Carrito</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body" id="lista-carrito"></div>
+    <div class="p-3 border-top">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <span style="font-size:0.82rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--gris-medio);">Total</span>
+        <span class="total-carrito" id="total-carrito">0€</span>
+      </div>
+      <button class="btn-principal w-100 justify-content-center"><i class="bi bi-credit-card"></i> Finalizar Compra</button>
+    </div>
+  </div>
+
+  <div id="toast-confirmacion" class="toast-notification">
+    <i class="bi bi-check-circle-fill"></i>
+    <span id="toast-mensaje">Producto añadido</span>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../JavaScript/main.js"></script>
+  <script>document.addEventListener('DOMContentLoaded', function () {const grid = document.getElementById('grid-productos');if (grid) grid.innerHTML = productos.slice(0, 4).map(p => crearTarjeta(p)).join('');});</script>
+</body>
+</html>
