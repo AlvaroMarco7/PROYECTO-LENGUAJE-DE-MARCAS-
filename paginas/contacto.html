@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkiAlpine | Contacto</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="../css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="../index/index.html">
+        <span class="logo-icono">⛷</span>
+        <div class="logo-texto">
+          <span class="logo-nombre">SkiAlpine</span>
+          <span class="logo-slogan">La cumbre del equipamiento</span>
+        </div>
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav mx-auto gap-1">
+          <li class="nav-item"><a class="nav-link" href="../index/index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="catalogo.html">Catálogo</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contacto.html">Contacto</a></li>
+        </ul>
+        <button class="btn-carrito nav-link position-relative" data-bs-toggle="offcanvas" data-bs-target="#panelCarrito">
+          <i class="bi bi-bag"></i> Carrito
+          <span class="carrito-badge" id="carrito-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- CABECERA -->
+  <section class="page-header">
+    <div class="container">
+      <nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../index/index.html">Inicio</a></li><li class="breadcrumb-item active">Contacto</li></ol></nav>
+      <span class="subtitulo-seccion">Estamos aquí para ayudarte</span>
+      <h1 class="titulo-seccion">CONTACTA<span>NOS</span></h1>
+      <div class="linea-decorativa"></div>
+      <p class="texto-muted">¿Tienes alguna duda? ¿Necesitas asesoramiento? Escríbenos.</p>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="seccion">
+    <div class="container">
+      <div class="row g-5">
+        <!-- Información -->
+        <div class="col-lg-4">
+          <h3 class="contact-section-title">Información</h3>
+          <div style="display:flex;flex-direction:column;gap:1rem;">
+            <div class="contact-box">
+              <i class="bi bi-geo-alt-fill contact-icon"></i>
+              <div><strong class="contact-title">Dirección</strong><p class="contact-text">Avda. Sierra Nevada, 42<br>18196 La Zubia, Granada</p></div>
+            </div>
+            <div class="contact-box">
+              <i class="bi bi-telephone-fill contact-icon"></i>
+              <div><strong class="contact-title">Teléfono</strong><a href="tel:+34958000000" class="contact-link">+34 958 000 000</a></div>
+            </div>
+            <div class="contact-box">
+              <i class="bi bi-envelope-fill contact-icon"></i>
+              <div><strong class="contact-title">Email</strong><a href="mailto:hola@skialpine.es" class="contact-link">hola@skialpine.es</a></div>
+            </div>
+            <div class="contact-box">
+              <i class="bi bi-clock-fill contact-icon"></i>
+              <div><strong class="contact-title">Horario</strong><p class="contact-text">Lunes – Sábado<br>10:00 a 19:00h</p></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formulario -->
+        <div class="col-lg-8">
+          <h3 class="contact-section-title">Envíanos un mensaje</h3>
+          <form id="formulario-contacto" onsubmit="enviarFormulario(event)">
+            <div class="row g-3">
+              <div class="col-sm-6"><label class="form-label">Nombre *</label><input type="text" class="form-control" id="nombre" placeholder="Tu nombre completo" required></div>
+              <div class="col-sm-6"><label class="form-label">Email *</label><input type="email" class="form-control" id="email" placeholder="tu@email.com" required></div>
+              <div class="col-sm-6"><label class="form-label">Teléfono</label><input type="tel" class="form-control" id="telefono" placeholder="+34 600 000 000"></div>
+              <div class="col-sm-6"><label class="form-label">Asunto *</label><select class="form-select" id="asunto" required><option value="">Selecciona un asunto</option><option>Consulta sobre un producto</option><option>Asesoramiento personalizado</option><option>Pedido y envío</option><option>Devolución o garantía</option><option>Otro</option></select></div>
+              <div class="col-12"><label class="form-label">Mensaje *</label><textarea class="form-control" id="mensaje" rows="5" placeholder="Cuéntanos en qué podemos ayudarte..." required style="resize:vertical;min-height:140px;"></textarea></div>
+              <div class="col-12"><button type="submit" class="btn-principal"><i class="bi bi-send"></i> Enviar Mensaje</button></div>
+            </div>
+          </form>
+          <div id="mensaje-exito" class="success-box"><i class="bi bi-check-circle-fill success-icon"></i><div class="success-content"><strong class="success-message">¡Mensaje enviado correctamente!</strong><p class="success-text">Nos pondremos en contacto contigo en menos de 24 horas.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="navbar-brand mb-3"><span class="logo-icono">⛷</span><div class="logo-texto"><span class="logo-nombre">SkiAlpine</span><span class="logo-slogan" style="color:#a0a8b8;">La cumbre del equipamiento</span></div></div>
+          <p class="footer-desc">Tu tienda de referencia en esquís desde 2010.</p>
+        </div>
+        <div class="col-6 col-lg-2"><h5>Tienda</h5><ul><li><a href="catalogo.html">Catálogo</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+        <div class="col-lg-4"><h5>Contacto rápido</h5><p style="font-size:.82rem;color:#a0a8b8;"><i class="bi bi-envelope me-2" style="color:var(--azul-principal);"></i>hola@skialpine.es<br><i class="bi bi-telephone me-2" style="color:var(--azul-principal);"></i>+34 958 000 000</p></div>
+      </div>
+      <div class="footer-bottom"><p>© 2025 SkiAlpine. Todos los derechos reservados.</p></div>
+    </div>
+  </footer>
+
+  <!-- CARRITO LATERAL -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="panelCarrito">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title"><i class="bi bi-bag me-2"></i> Tu Carrito</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body" id="lista-carrito"></div>
+    <div class="p-3 border-top">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <span style="font-size:.82rem;text-transform:uppercase;letter-spacing:.1em;color:var(--gris-medio);">Total</span>
+        <span class="total-carrito" id="total-carrito">0€</span>
+      </div>
+      <button class="btn-principal w-100 justify-content-center"><i class="bi bi-credit-card"></i> Finalizar Compra</button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../JavaScript/main.js"></script>
+  <script>function enviarFormulario(e){e.preventDefault();const n=document.getElementById('nombre').value,a=document.getElementById('email').value,o=document.getElementById('asunto').value,t=document.getElementById('mensaje').value;n&&a&&o&&t?(document.getElementById('formulario-contacto').style.display='none',document.getElementById('mensaje-exito').classList.add('show')):alert('Por favor, rellena todos los campos obligatorios.')}</script>
+</body>
+</html>
